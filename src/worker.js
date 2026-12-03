@@ -1,0 +1,1 @@
+import{a as s}from"./part-5P5XUHMR.js";import"./part-DEMEGGGE.js";self.onmessage=({data:a})=>{let e=s(a),r=[...Object.values(e.surface),...Object.values(e.dust),e.shell];self.postMessage(e,r.map(t=>t.buffer))};
